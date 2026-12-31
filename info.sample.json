@@ -1,0 +1,19 @@
+{
+  "title": "Python → C++ குறியீடு ஒப்பீட்டுச் சிம்முலேட்டர்",
+  "subject": "Computer Science",
+  "topic": "Python with C++",
+  "subtopic": "Python vs C++ Syntax",
+  "related_topics": ["Variables and Data Types", "Input and Output", "if else", "for loop", "Functions", "Array and List"],
+  "class": "12",
+  "teacher_name": "ஆசிரியர் பெயர்",
+  "designation": "PG Assistant / Computer Science Teacher",
+  "school": "பள்ளியின் பெயர்",
+  "district": "மாவட்டம்",
+  "language": "Tamil",
+  "offline_ready": true,
+  "original_work": true,
+  "license_agreed": true,
+  "github_username": "your-github-username",
+  "credits": "",
+  "summary": "ஒரே கருத்தை Python மற்றும் C++-ல் எவ்வாறு எழுதுவது என்பதைப் பக்க-by-பக்கக் காட்டி, இரண்டின் வெளியீட்டையும் ஒப்பிட்டுக் காட்டும் சிம்முலேட்டர்."
+}

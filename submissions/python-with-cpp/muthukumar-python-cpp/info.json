@@ -1,0 +1,19 @@
+{
+  "title": "Python with C++ — ஊடாடும் ஒப்பீட்டுச் சிம்முலேட்டர்",
+  "subject": "Computer Science",
+  "topic": "Python with C++",
+  "subtopic": "Python vs C++ Syntax & Basics",
+  "related_topics": ["Variables and Data Types", "Input and Output", "if else", "for loop", "Functions", "Array and List", "String Handling"],
+  "class": "12",
+  "teacher_name": "P.MuthuKumar",
+  "designation": "PG Assistant / Computer Science Teacher",
+  "school": "GGHSS, Pochampalli",
+  "district": "Krishnagiri",
+  "language": "Tamil",
+  "offline_ready": true,
+  "original_work": true,
+  "license_agreed": true,
+  "github_username": "pmk2k7",
+  "credits": "P.MuthuKumar, GGHSS, Pochampalli, Krishnagiri",
+  "summary": "மாறிகள், உள்ளீடு/வெளியீடு, if/else, for loop, சார்புகள், list/array, string ஆகிய கருத்துகளை Python மற்றும் C++-ல் பக்க-by-பக்கக் காட்டி, output மற்றும் வினாடி வினாவுடன் விளக்கும் Offline சிம்முலேட்டர்."
+}
